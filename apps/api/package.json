@@ -1,0 +1,1 @@
+{"name":"@nosferatu/api","private":true,"main":"server.js","type":"commonjs","dependencies":{"express":"^4.19.2"}}

@@ -1,0 +1,11 @@
+{
+  "name": "nosferatu-ai",
+  "private": true,
+  "workspaces": ["apps/*","packages/*"],
+  "scripts": {
+    "dev:api": "node apps/api/server.js",
+    "dev:worker": "node apps/worker/runner.js",
+    "lint": "node scripts/lint-lite.js",
+    "test": "node scripts/smoke-test.js"
+  }
+}

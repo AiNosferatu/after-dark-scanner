@@ -1,0 +1,14 @@
+[Unit]
+Description=Nosferatu API
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/nosferatu-ai
+EnvironmentFile=/opt/nosferatu-ai/.env
+ExecStart=/usr/bin/node apps/api/server.js
+Restart=always
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
